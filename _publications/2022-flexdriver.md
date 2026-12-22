@@ -14,6 +14,8 @@ youtube:
 awards: IEEE MICRO Top Picks 2023 honorable mention
 ---
 
+A [journal version](/publications/2026-flexdriver) appeared in ACM Transactions on Computer Systems in 2026.
+
 We propose a new system design for connecting hardware and
 FPGA accelerators to the network, allowing the accelerator to directly
 control commodity Network Interface Cards (NICs) without
