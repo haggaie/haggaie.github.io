@@ -37,7 +37,7 @@ When you are initially working your website, it is very useful to be able to pre
 
 ## Deploying to GitHub Pages
 
-The workflow in `.github/workflows/jekyll.yml` builds with Ruby 4.0 and Jekyll 4, then deploys the generated site. In the repository's **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source when enabling this workflow. Pushes to `master` then build and deploy automatically.
+The workflow in `.github/workflows/jekyll.yml` builds with Ruby 4.0 and Jekyll 4, then deploys the generated site. In the repository's **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source when enabling this workflow. Pushes to `main` then build and deploy automatically.
 
 If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
 
